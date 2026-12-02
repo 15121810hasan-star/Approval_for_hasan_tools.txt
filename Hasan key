@@ -1,12 +1,21 @@
 {
-    "active_keys": [
-        {
-            "key": "YOUR_DEVICE_KEY",
-            "name": "Hasan",
-            "plan": "Lifetime",
-            "approved_date": "2026-12-02",
-            "expiry_date": "Lifetime"
-        }
-    ],
-    "expired_history": {}
+  "active_keys": [
+    {
+      "key": "507E8BD4E90801AB",
+      "name": "Hasan",
+      "plan": "Lifetime",
+      "status": "active",
+      "approved_date": "2026-12-03",
+      "expiry_date": "Lifetime"
+    },
+    {
+      "key": "USER_SENT_DEVICE_KEY_HERE",
+      "name": "New User",
+      "plan": "Monthly",
+      "status": "active",
+      "approved_date": "2026-12-03",
+      "expiry_date": "2027-01-03"
+    }
+  ],
+  "disabled_keys": []
 }
