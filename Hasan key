@@ -1,0 +1,12 @@
+{
+    "active_keys": [
+        {
+            "key": "YOUR_DEVICE_KEY",
+            "name": "Hasan",
+            "plan": "Lifetime",
+            "approved_date": "2026-12-02",
+            "expiry_date": "Lifetime"
+        }
+    ],
+    "expired_history": {}
+}
